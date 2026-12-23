@@ -1,0 +1,6 @@
+{
+  "name": "CritiCare Hospital Bhandup",
+  "description": "Futuristic multispecialty hospital showcase for CritiCare Hospital Bhandup West, Mumbai featuring 24x7 emergency access, online appointment booking, doctor directory, department showcase, and patient portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
